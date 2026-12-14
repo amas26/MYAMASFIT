@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0d12" />
+    <title>Administrimi · MYAMASFIT</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body class="app-page">
+    <header class="app-topbar">
+      <a href="index.html" class="app-brand"><img src="logo.svg" alt="MYAMASFIT" /></a>
+      <nav class="app-nav"><a class="active" href="#overview">Administrimi</a><a href="#plans">Planet</a><a href="#professionals">Ekspertët</a><a href="#gyms">Palestrat</a><a href="#bookings">Rezervimet</a></nav>
+      <div class="account-tools"><span id="accountName">Admin</span><button class="btn btn-outline" type="button" data-signout>Dil</button></div>
+    </header>
+    <main class="app-container">
+      <div id="appNotice" class="notice hidden" role="status"></div>
+      <section class="dashboard-welcome" id="overview">
+        <div><p class="eyebrow"><span></span> KONTROLL I PLOTË</p><h1>Paneli i <em>administratorit</em></h1><p class="muted">Menaxho katalogun, anëtarët dhe kërkesat e rezervimit.</p></div>
+        <a href="index.html" class="btn btn-outline dark">Shiko website-in ↗</a>
+      </section>
+      <section class="metric-grid">
+        <article class="metric-card"><span>Anëtarë</span><strong id="adminUsersCount">—</strong><small>Llogari të regjistruara</small></article>
+        <article class="metric-card"><span>Rezervime të hapura</span><strong id="adminBookingsCount">—</strong><small>Kërkojnë vëmendje</small></article>
+        <article class="metric-card"><span>Planet aktive</span><strong id="adminPlansCount">—</strong><small>Të publikuara</small></article>
+      </section>
+      <section class="app-section" id="plans">
+        <div class="app-section-heading"><div><p class="eyebrow"><span></span> KATALOGU</p><h2>Planet</h2></div></div>
+        <form class="admin-form" data-admin-create="plans">
+          <input name="name" placeholder="Emri i planit" required maxlength="100" />
+          <input name="category" placeholder="Kategoria" maxlength="60" />
+          <input name="duration_weeks" type="number" placeholder="Javë" min="1" max="104" required />
+          <input name="price_cents" type="number" placeholder="Çmimi (€)" min="0" step="0.01" required />
+          <input name="description" placeholder="Përshkrimi" required maxlength="500" />
+          <button class="btn btn-primary" type="submit">Shto planin</button>
+        </form>
+        <div class="table-wrap"><table><thead><tr><th>Plani</th><th>Kategoria</th><th>Kohëzgjatja</th><th>Çmimi</th><th>Publikuar</th><th>Veprime</th></tr></thead><tbody id="adminPlans"><tr><td colspan="6">Duke ngarkuar…</td></tr></tbody></table></div>
+      </section>
+      <section class="app-section" id="professionals">
+        <div class="app-section-heading"><div><p class="eyebrow"><span></span> EKIPI</p><h2>Trajnerë & nutricionistë</h2></div></div>
+        <form class="admin-form" data-admin-create="professionals">
+          <input name="name" placeholder="Emri i ekspertit" required maxlength="100" />
+          <select name="specialty"><option value="trainer">Trajner</option><option value="nutritionist">Nutricionist</option></select>
+          <input name="hourly_rate_cents" type="number" placeholder="Tarifa (€)" min="0" step="0.01" required />
+          <input name="bio" placeholder="Përshkrimi / specializimi" required maxlength="500" />
+          <button class="btn btn-primary" type="submit">Shto ekspertin</button>
+        </form>
+        <div class="table-wrap"><table><thead><tr><th>Emri</th><th>Specialiteti</th><th>Tarifa</th><th>Publikuar</th><th>Veprime</th></tr></thead><tbody id="adminProfessionals"><tr><td colspan="5">Duke ngarkuar…</td></tr></tbody></table></div>
+      </section>
+      <section class="app-section" id="gyms">
+        <div class="app-section-heading"><div><p class="eyebrow"><span></span> LOKACIONET</p><h2>Palestrat</h2></div></div>
+        <form class="admin-form" data-admin-create="gyms">
+          <input name="name" placeholder="Emri i palestrës" required maxlength="100" />
+          <input name="city" placeholder="Qyteti" required maxlength="80" />
+          <input name="address" placeholder="Adresa" maxlength="180" />
+          <input name="description" placeholder="Përshkrimi" maxlength="500" />
+          <button class="btn btn-primary" type="submit">Shto palestrën</button>
+        </form>
+        <div class="table-wrap"><table><thead><tr><th>Emri</th><th>Qyteti</th><th>Adresa</th><th>Publikuar</th><th>Veprime</th></tr></thead><tbody id="adminGyms"><tr><td colspan="5">Duke ngarkuar…</td></tr></tbody></table></div>
+      </section>
+      <section class="app-section" id="bookings">
+        <div class="app-section-heading"><div><p class="eyebrow"><span></span> KËRKESAT E KLIENTËVE</p><h2>Rezervimet</h2></div></div>
+        <div class="table-wrap"><table><thead><tr><th>Klienti</th><th>Shërbimi</th><th>Data</th><th>Statusi</th><th>Shënimi</th><th>Veprim</th></tr></thead><tbody id="adminBookings"><tr><td colspan="6">Duke ngarkuar…</td></tr></tbody></table></div>
+      </section>
+      <section class="app-section" id="members">
+        <div class="app-section-heading"><div><p class="eyebrow"><span></span> PËRDORUESIT</p><h2>Anëtarët</h2></div></div>
+        <div class="table-wrap"><table><thead><tr><th>Emri</th><th>Email</th><th>Roli</th><th>Regjistruar</th></tr></thead><tbody id="adminMembers"><tr><td colspan="4">Duke ngarkuar…</td></tr></tbody></table></div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

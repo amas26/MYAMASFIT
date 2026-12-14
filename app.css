@@ -1,0 +1,101 @@
+.app-page { min-height: 100vh; background: #f5f6f8; }
+.app-topbar { min-height: 76px; padding: 12px max(24px, calc((100vw - 1180px)/2)); display: flex; align-items: center; gap: 34px; background: #090c11; color: white; }
+.app-brand { width: 160px; flex: 0 0 160px; }
+.app-brand img { width: 160px; height: 46px; object-fit: contain; }
+.app-nav { display: flex; gap: 24px; align-items: center; flex: 1; }
+.app-nav a { color: #a7adb7; font-size: 13px; font-weight: 700; }
+.app-nav a:hover, .app-nav a.active { color: white; }
+.account-tools { display: flex; align-items: center; gap: 15px; font-size: 13px; }
+.account-tools .btn { height: 38px; padding-inline: 16px; }
+.app-page .btn-outline { color: #202733; border-color: #cfd4dc; }
+.app-page .btn-outline:hover { background: #10151d; color: white; }
+.app-topbar .btn-outline { color: white; border-color: rgba(255,255,255,.28); }
+.app-topbar .btn-outline:hover { color: #10151d; background: white; }
+.app-container { width: min(1180px, calc(100% - 40px)); margin: 0 auto; padding: 54px 0 100px; }
+.dashboard-welcome { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 32px; }
+.dashboard-welcome h1 { margin: 14px 0 8px; font-family: Impact, "Arial Black", sans-serif; font-size: clamp(38px, 5vw, 58px); line-height: 1; text-transform: uppercase; }
+.dashboard-welcome h1 em { color: var(--blue); font-style: normal; }
+.muted { color: #737b87; line-height: 1.65; }
+.metric-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.metric-card { background: white; padding: 22px 24px; border: 1px solid #e8eaee; display: flex; flex-direction: column; gap: 9px; }
+.metric-card > span { color: #69717e; font-size: 13px; font-weight: 600; }
+.metric-card strong { color: #10151d; font-family: Impact, "Arial Black", sans-serif; font-size: 34px; }
+.metric-card small { color: #9aa0a9; font-size: 11px; }
+.metric-card .status-text { color: #218651; font-size: 25px; }
+.app-section { padding-top: 60px; scroll-margin-top: 24px; }
+.app-section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 22px; }
+.app-section-heading h2 { margin: 9px 0 0; font-family: Impact, "Arial Black", sans-serif; font-size: 34px; line-height: 1.1; text-transform: uppercase; }
+.data-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.data-card { padding: 23px; border: 1px solid #e7e9ed; background: white; min-height: 200px; display: flex; flex-direction: column; align-items: flex-start; }
+.data-card .tag { margin-bottom: 12px; }
+.data-card h3 { margin: 3px 0 8px; font-family: Impact, "Arial Black", sans-serif; font-size: 23px; text-transform: uppercase; }
+.data-card p { color: #747c87; font-size: 13px; line-height: 1.55; margin: 0 0 16px; }
+.data-card .card-meta { color: #1d2735; font-weight: 700; font-size: 13px; margin-top: auto; padding: 10px 0 14px; }
+.data-card .btn { min-height: 40px; height: 40px; font-size: 12px; padding: 0 14px; }
+.table-wrap { width: 100%; overflow-x: auto; background: white; border: 1px solid #e8eaee; }
+.table-wrap table { width: 100%; min-width: 700px; border-collapse: collapse; text-align: left; }
+.table-wrap th, .table-wrap td { padding: 14px 16px; border-bottom: 1px solid #edf0f3; font-size: 12px; }
+.table-wrap th { color: #727a86; font-size: 10px; text-transform: uppercase; letter-spacing: .8px; background: #fafbfc; }
+.table-wrap td { color: #202733; }
+.table-wrap tr:last-child td { border-bottom: 0; }
+.table-wrap td .btn { height: 34px; padding-inline: 11px; font-size: 11px; }
+.table-action { border: 0; padding: 6px 8px; background: #edf3ff; color: #2456b8; font: inherit; font-size: 11px; font-weight: 700; }
+.table-action.danger { background: #fff0f0; color: #a52e2e; margin-left: 5px; }
+.table-wrap select { padding: 8px; border: 1px solid #dfe3e8; background: white; }
+.admin-form { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; padding: 15px; background: white; border: 1px solid #e8eaee; }
+.admin-form input, .admin-form select { min-width: 120px; flex: 1; height: 40px; border: 1px solid #dfe3e8; padding: 0 10px; font: inherit; font-size: 12px; color: #171d25; background: white; }
+.admin-form input[name="description"], .admin-form input[name="bio"] { min-width: 180px; }
+.admin-form .btn { height: 40px; padding: 0 14px; font-size: 12px; }
+.notice { margin-bottom: 20px; padding: 14px 16px; border: 1px solid #c8d8ff; background: #edf3ff; color: #234a99; font-size: 13px; }
+.notice.error { border-color: #efc3c3; background: #fff0f0; color: #a52e2e; }
+.notice.success { border-color: #c3e8d1; background: #effaf3; color: #21663d; }
+.hidden { display: none !important; }
+
+.auth-page { background: #0a0d12; color: white; }
+.auth-page .app-topbar { justify-content: space-between; }
+.back-link { color: #c3c8d1; font-size: 13px; }
+.auth-wrap { min-height: calc(100vh - 76px); display: grid; place-items: center; padding: 42px 18px; background: radial-gradient(ellipse at 50% 20%, #17243b, #0a0d12 65%); }
+.auth-card { width: min(460px, 100%); padding: 38px; background: #111720; border: 1px solid rgba(255,255,255,.1); box-shadow: 0 30px 90px rgba(0,0,0,.28); }
+.auth-card h1 { margin: 14px 0 0; font-family: Impact, "Arial Black", sans-serif; font-size: 38px; text-transform: uppercase; }
+.auth-card .muted { margin: 8px 0 22px; color: #9aa3b0; font-size: 13px; }
+.auth-tabs { display: grid; grid-template-columns: 1fr 1fr; border-bottom: 1px solid rgba(255,255,255,.12); margin-bottom: 20px; }
+.auth-tab { padding: 12px; background: transparent; color: #9aa3b0; border: 0; border-bottom: 2px solid transparent; font-weight: 700; }
+.auth-tab.active { color: white; border-bottom-color: var(--blue); }
+.form-stack { display: flex; flex-direction: column; gap: 14px; }
+.form-field { display: flex; flex-direction: column; gap: 7px; color: #d7dce4; font-size: 12px; font-weight: 700; }
+.form-field input, .form-field select, .form-field textarea { width: 100%; min-height: 46px; padding: 11px 12px; border: 1px solid #38404c; background: #0d1219; color: white; border-radius: 2px; font: inherit; font-size: 14px; }
+.form-field textarea { resize: vertical; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus { outline: 2px solid rgba(43,115,255,.5); border-color: var(--blue); }
+.form-submit { width: 100%; margin-top: 3px; }
+.form-message { margin: 0; min-height: 18px; color: #9db8ff; font-size: 12px; line-height: 1.5; }
+.form-message.error { color: #ff9a9a; }
+.forgot-link { display: block; margin-top: 16px; color: #a8bfff; font-size: 12px; }
+.app-dialog { width: min(460px, calc(100% - 32px)); padding: 28px; border: 1px solid #e4e7ec; box-shadow: 0 24px 80px #0004; }
+.app-dialog::backdrop { background: #060910b8; }
+.app-dialog h2 { margin: 10px 0 22px; font-family: Impact, "Arial Black", sans-serif; text-transform: uppercase; }
+.dialog-close { display: flex; justify-content: end; }
+.dialog-close button { border: 0; background: transparent; font-size: 28px; color: #59616c; }
+
+@media (max-width: 850px) {
+  .app-topbar { flex-wrap: wrap; gap: 12px; padding: 12px 20px; }
+  .app-brand { flex-basis: 130px; width: 130px; }
+  .app-brand img { width: 130px; }
+  .app-nav { order: 3; overflow-x: auto; flex-basis: 100%; gap: 20px; padding: 8px 0 3px; }
+  .app-nav a { white-space: nowrap; }
+  .account-tools { margin-left: auto; }
+  .app-container { padding-top: 34px; }
+}
+@media (max-width: 620px) {
+  .dashboard-welcome { align-items: flex-start; flex-direction: column; }
+  .dashboard-welcome h1 { font-size: 40px; }
+  .metric-grid { grid-template-columns: 1fr; gap: 9px; }
+  .metric-card { padding: 16px 18px; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 3px 12px; }
+  .metric-card strong { grid-column: 2; grid-row: 1 / span 2; }
+  .metric-card small { grid-column: 1; }
+  .data-grid { grid-template-columns: 1fr; }
+  .app-section { padding-top: 42px; }
+  .app-section-heading h2 { font-size: 29px; }
+  .auth-card { padding: 28px 21px; }
+  .admin-form { align-items: stretch; flex-direction: column; }
+  .admin-form input, .admin-form select { flex-basis: 40px; }
+}

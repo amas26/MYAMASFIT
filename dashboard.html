@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0d12" />
+    <title>Paneli im · MYAMASFIT</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body class="app-page">
+    <header class="app-topbar">
+      <a href="index.html" class="app-brand"><img src="logo.svg" alt="MYAMASFIT" /></a>
+      <nav class="app-nav"><a class="active" href="#overview">Paneli</a><a href="#programs">Planet</a><a href="#professionals">Ekspertët</a><a href="#bookings">Rezervimet</a></nav>
+      <div class="account-tools"><span id="accountName">Llogaria</span><button class="btn btn-outline" type="button" data-signout>Dil</button></div>
+    </header>
+    <main class="app-container">
+      <div id="appNotice" class="notice hidden" role="status"></div>
+      <section class="dashboard-welcome" id="overview">
+        <div><p class="eyebrow"><span></span> HAPËSIRA JOTE</p><h1>Mirë se erdhe, <em id="welcomeName">atlet</em></h1><p class="muted">Zgjidh planin tënd të radhës dhe vazhdo progresin.</p></div>
+        <a href="#programs" class="btn btn-primary">Eksploro planet <span>↗</span></a>
+      </section>
+      <section class="metric-grid">
+        <article class="metric-card"><span>Planet aktive</span><strong id="myPlanCount">—</strong><small>Planet e disponueshme</small></article>
+        <article class="metric-card"><span>Rezervime</span><strong id="myBookingCount">—</strong><small>Kërkesat e tua</small></article>
+        <article class="metric-card"><span>Statusi</span><strong class="status-text">Aktiv</strong><small>Llogaria jote MYAMASFIT</small></article>
+      </section>
+      <section class="app-section" id="programs">
+        <div class="app-section-heading"><div><p class="eyebrow"><span></span> GJEJ PROGRAMIN</p><h2>Planet e stërvitjes</h2></div></div>
+        <div class="data-grid" id="clientPlans"><p class="muted">Duke ngarkuar planet…</p></div>
+      </section>
+      <section class="app-section" id="professionals">
+        <div class="app-section-heading"><div><p class="eyebrow"><span></span> EKSPERTË TË VERIFIKUAR</p><h2>Trajnerë & nutricionistë</h2></div></div>
+        <div class="data-grid" id="clientProfessionals"><p class="muted">Duke ngarkuar ekspertët…</p></div>
+      </section>
+      <section class="app-section" id="gyms">
+        <div class="app-section-heading"><div><p class="eyebrow"><span></span> STËRVITU AFËR TEJE</p><h2>Palestra</h2></div></div>
+        <div class="data-grid" id="clientGyms"><p class="muted">Duke ngarkuar palestrat…</p></div>
+      </section>
+      <section class="app-section" id="bookings">
+        <div class="app-section-heading"><div><p class="eyebrow"><span></span> AKTIVITETI YT</p><h2>Rezervimet e mia</h2></div></div>
+        <div class="table-wrap"><table><thead><tr><th>Shërbimi</th><th>Data</th><th>Statusi</th><th>Shënimi</th></tr></thead><tbody id="clientBookings"><tr><td colspan="4">Duke ngarkuar…</td></tr></tbody></table></div>
+      </section>
+    </main>
+    <dialog id="bookingDialog" class="app-dialog">
+      <form method="dialog" class="dialog-close"><button aria-label="Mbyll">×</button></form>
+      <p class="eyebrow"><span></span> KËRKESË RE</p><h2>Rezervo shërbimin</h2>
+      <form id="bookingForm" class="form-stack">
+        <input type="hidden" name="item_id" /><input type="hidden" name="item_type" />
+        <label class="form-field">Data e preferuar<input type="date" name="booking_date" required /></label>
+        <label class="form-field">Shënim për ekspertin<textarea name="note" rows="3" maxlength="800" placeholder="Qëllimi, orari i preferuar…"></textarea></label>
+        <button class="btn btn-primary form-submit" type="submit">Dërgo kërkesën</button><p class="form-message" id="bookingMessage" role="status"></p>
+      </form>
+    </dialog>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

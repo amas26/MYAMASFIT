@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0d12" />
+    <title>Hyr ose krijo llogari · MYAMASFIT</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="app.css" />
+  </head>
+  <body class="app-page auth-page">
+    <header class="app-topbar">
+      <a href="index.html" class="app-brand"><img src="logo.svg" alt="MYAMASFIT" /></a>
+      <a href="index.html" class="back-link">← Kthehu te faqja</a>
+    </header>
+    <main class="auth-wrap">
+      <section class="auth-card">
+        <p class="eyebrow"><span></span> MIRË SE ERDHE</p>
+        <h1 id="authTitle">Hyr në llogari</h1>
+        <p class="muted" id="authIntro">Vazhdo planin tënd të fitnesit.</p>
+        <div class="auth-tabs" role="tablist">
+          <button class="auth-tab active" type="button" data-auth-mode="login">Hyr</button>
+          <button class="auth-tab" type="button" data-auth-mode="signup">Krijo llogari</button>
+        </div>
+        <form id="authForm" class="form-stack">
+          <label class="form-field signup-only hidden">Emri i plotë<input name="full_name" autocomplete="name" minlength="2" /></label>
+          <label class="form-field signup-only hidden">Roli
+            <select name="role">
+              <option value="client">Klient</option>
+              <option value="trainer">Trajner</option>
+              <option value="nutritionist">Nutricionist</option>
+            </select>
+          </label>
+          <label class="form-field">Email<input name="email" type="email" autocomplete="email" required /></label>
+          <label class="form-field">Fjalëkalimi<input name="password" type="password" autocomplete="current-password" minlength="8" required /></label>
+          <button class="btn btn-primary form-submit" type="submit" id="authSubmit">Hyr</button>
+          <p class="form-message" id="authMessage" role="status" aria-live="polite"></p>
+        </form>
+        <a class="forgot-link" href="#" id="resetPassword">Harrove fjalëkalimin?</a>
+        <form id="passwordResetForm" class="form-stack hidden">
+          <label class="form-field">Fjalëkalimi i ri<input name="password" type="password" minlength="8" autocomplete="new-password" required /></label>
+          <button class="btn btn-primary form-submit" type="submit">Ruaj fjalëkalimin</button>
+          <p class="form-message" id="passwordResetMessage" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
