@@ -1,3 +1,4 @@
-// Set these values from Supabase: Project Settings > API.
-window.MYAMASFIT_SUPABASE_URL = "https://YOUR_PROJECT_ID.supabase.co";
-window.MYAMASFIT_SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY";
+// Public client configuration from Supabase: Project Settings > API.
+// The publishable key is designed for use in browser applications.
+window.MYAMASFIT_SUPABASE_URL = "https://znsizbmjfwgazmgygtvb.supabase.co";
+window.MYAMASFIT_SUPABASE_ANON_KEY = "sb_publishable_jjE5rR4UzTuYjWxSgVWD1A_-8tr-GdW";
