@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 150" role="img" aria-label="MYAMASFIT">
+  <g transform="translate(14 20)">
+    <path d="M0 100L78 0l30 48-48 52z" fill="#2b73ff"/>
+    <path d="M48 100L132 0l83 100h-38l-45-55-46 55z" fill="#fff"/>
+    <path d="M204 0h135l-26 34h-135zM230 52h98l-26 34h-98z" fill="#2b73ff"/>
+  </g>
+  <text x="10" y="139" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="58" letter-spacing="3">MYAMASFIT</text>
+</svg>

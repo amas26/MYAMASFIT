@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3a4659"/><stop offset="1" stop-color="#080b10"/></linearGradient></defs>
+  <rect width="700" height="900" fill="url(#b)"/>
+  <circle cx="375" cy="205" r="76" fill="#9a9fa7"/>
+  <path d="M320 170c20-62 115-68 145-3l-38 24-31-38-35 50z" fill="#15191f"/>
+  <path d="M245 810c15-190 24-328 57-424 20-58 46-95 78-95 68 0 117 45 142 122 25 80 25 232 43 397z" fill="#20262f"/>
+  <path d="M385 288c4 92 21 190 38 282l-92 4c8-104 7-197-18-290z" fill="#69717d"/>
+  <path d="M257 370l-140 95 27 43 145-73zM505 373l142 96-30 41-144-75z" fill="#252b35"/>
+  <circle cx="112" cy="478" r="48" fill="#11151b"/><circle cx="658" cy="479" r="48" fill="#11151b"/>
+  <rect x="82" y="466" width="145" height="24" rx="12" fill="#11151b"/>
+  <rect x="500" y="467" width="145" height="24" rx="12" fill="#11151b"/>
+  <path d="M210 420l60 26-45 252-78-7zM490 422l-58 27 48 251 77-8z" fill="#141820"/>
+  <path d="M260 810l48-10 38 100h-105zM472 810l-48-10-38 100h105z" fill="#11141a"/>
+</svg>
